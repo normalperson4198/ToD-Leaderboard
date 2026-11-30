@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T01:19:45.876354+00:00",
+  "updated_at": "2026-11-30T10:00:21.076391+00:00",
   "players": {
     "went1xgmd": {
       "id": 38987,
       "username": "went1xgd",
-      "global_placement": 14623,
+      "global_placement": 14629,
       "points": 0.07,
       "country": "Belarus",
       "badge": "pc",
@@ -29,7 +29,7 @@
     "Magnum": {
       "id": 18356,
       "username": "Magnum",
-      "global_placement": 3970,
+      "global_placement": 3971,
       "points": 3.47,
       "country": "Moldova",
       "badge": "pc",
@@ -1087,7 +1087,7 @@
     "Vanchos": {
       "id": 18210,
       "username": "Vanchos",
-      "global_placement": 1975,
+      "global_placement": 1976,
       "points": 11.92,
       "country": "Ukraine",
       "badge": "pc",
@@ -4856,7 +4856,7 @@
     "M Ok You": {
       "id": 41742,
       "username": "M Ok You",
-      "global_placement": 9129,
+      "global_placement": 9130,
       "points": 0.65,
       "country": "Unknown",
       "badge": "pc",
@@ -4881,7 +4881,7 @@
     "mirageee": {
       "id": 28256,
       "username": "mirageee",
-      "global_placement": 11694,
+      "global_placement": 11698,
       "points": 0.27,
       "country": "Kazakhstan",
       "badge": "pc",
@@ -5113,7 +5113,7 @@
     "meyv": {
       "id": 37330,
       "username": "meyv",
-      "global_placement": 5644,
+      "global_placement": 5646,
       "points": 1.81,
       "country": "Unknown",
       "badge": "pc",
@@ -7108,7 +7108,7 @@
     "Tanker674": {
       "id": 26186,
       "username": "Tanker674",
-      "global_placement": 5571,
+      "global_placement": 5572,
       "points": 1.86,
       "country": "Belarus",
       "badge": "pc",
