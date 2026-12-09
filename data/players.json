@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T20:52:36.648128+00:00",
+  "updated_at": "2026-12-09T05:13:05.755063+00:00",
   "players": {
     "went1xgmd": {
       "id": 38987,
       "username": "went1xgd",
-      "global_placement": 14826,
+      "global_placement": 14833,
       "points": 0.07,
       "country": "Belarus",
       "badge": "pc",
@@ -29,7 +29,7 @@
     "Magnum": {
       "id": 18356,
       "username": "Magnum",
-      "global_placement": 4008,
+      "global_placement": 4012,
       "points": 3.47,
       "country": "Moldova",
       "badge": "pc",
@@ -3099,7 +3099,7 @@
     "egyssgd": {
       "id": 31906,
       "username": "egyssgd",
-      "global_placement": 8428,
+      "global_placement": 8431,
       "points": 0.79,
       "country": "Russia",
       "badge": "pc",
@@ -3152,7 +3152,7 @@
     "Velance": {
       "id": 24510,
       "username": "Velance",
-      "global_placement": 3181,
+      "global_placement": 3185,
       "points": 5.09,
       "country": "Russia",
       "badge": "pc",
@@ -3499,7 +3499,7 @@
     "ferux": {
       "id": 33994,
       "username": "ferux",
-      "global_placement": 4508,
+      "global_placement": 4509,
       "points": 2.84,
       "country": "Belarus",
       "badge": "pc",
@@ -4166,11 +4166,39 @@
       "id": 21129,
       "username": "forewad",
       "global_placement": 288,
-      "points": 635.77,
+      "points": 636.07,
       "country": "Russia",
       "badge": "pc",
       "is_banned": false,
       "completed_levels": [
+        {
+          "id": 2751,
+          "ingame_id": null,
+          "name": "Sweater Weather",
+          "placement": 1666,
+          "points": null,
+          "creator": null,
+          "holder": null,
+          "verification_url": null,
+          "level_url": "https://demonlist.org/classic/2751",
+          "video_url": "https://youtu.be/JiXBy18eASo?si=rWBr0WnZH2hTwbWV",
+          "percent": 100,
+          "status": "accepted"
+        },
+        {
+          "id": 1980,
+          "ingame_id": null,
+          "name": "Dark Odyssey",
+          "placement": 1708,
+          "points": null,
+          "creator": null,
+          "holder": null,
+          "verification_url": null,
+          "level_url": "https://demonlist.org/classic/1980",
+          "video_url": "https://youtu.be/vGwaO1xIX5Q?si=GYYFgGwKJs69nZqn",
+          "percent": 100,
+          "status": "accepted"
+        },
         {
           "id": 3094,
           "ingame_id": null,
@@ -4330,7 +4358,7 @@
     "CosmoReator": {
       "id": 24070,
       "username": "CosmoReator",
-      "global_placement": 4506,
+      "global_placement": 4507,
       "points": 2.84,
       "country": "Russia",
       "badge": "pc",
@@ -4870,7 +4898,7 @@
     "M Ok You": {
       "id": 41742,
       "username": "M Ok You",
-      "global_placement": 6899,
+      "global_placement": 6901,
       "points": 1.22,
       "country": "Unknown",
       "badge": "pc",
@@ -4909,7 +4937,7 @@
     "mirageee": {
       "id": 28256,
       "username": "mirageee",
-      "global_placement": 11854,
+      "global_placement": 11860,
       "points": 0.27,
       "country": "Kazakhstan",
       "badge": "pc",
@@ -4948,7 +4976,7 @@
     "Stylish": {
       "id": 2629,
       "username": "Stylish",
-      "global_placement": 3685,
+      "global_placement": 3687,
       "points": 4.01,
       "country": "Russia",
       "badge": "pc",
@@ -5194,7 +5222,7 @@
     "Redis_GD435": {
       "id": 21222,
       "username": "Redis_GD435",
-      "global_placement": 3675,
+      "global_placement": 3677,
       "points": 4.03,
       "country": "Russia",
       "badge": "pc",
@@ -5664,7 +5692,7 @@
     "clandd": {
       "id": 29605,
       "username": "clandd",
-      "global_placement": 3370,
+      "global_placement": 3371,
       "points": 4.61,
       "country": "Belarus",
       "badge": "pc",
@@ -5773,7 +5801,7 @@
     "Skraity": {
       "id": 28896,
       "username": "Skraity",
-      "global_placement": 7144,
+      "global_placement": 7146,
       "points": 1.12,
       "country": "Ukraine",
       "badge": "pc",
@@ -8737,7 +8765,7 @@
     "n0rmalGD": {
       "id": 29533,
       "username": "n0rmalGD",
-      "global_placement": 3083,
+      "global_placement": 3088,
       "points": 5.39,
       "country": "Germany",
       "badge": "pc",
