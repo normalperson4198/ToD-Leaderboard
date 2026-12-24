@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T09:20:21.116450+00:00",
+  "updated_at": "2026-12-24T16:40:28.949522+00:00",
   "players": {
     "went1xgmd": {
       "id": 38987,
       "username": "went1xgd",
-      "global_placement": 14270,
+      "global_placement": 14273,
       "points": 0.12,
       "country": "Belarus",
       "badge": "pc",
@@ -217,7 +217,7 @@
         {
           "id": 2519,
           "ingame_id": null,
-          "name": "Hazy Skyscraper",
+          "name": "Hazy Skyscrapr",
           "placement": 822,
           "points": null,
           "creator": null,
@@ -3127,7 +3127,7 @@
     "egyssgd": {
       "id": 31906,
       "username": "egyssgd",
-      "global_placement": 8597,
+      "global_placement": 8598,
       "points": 0.79,
       "country": "Russia",
       "badge": "pc",
@@ -4940,7 +4940,7 @@
     "M Ok You": {
       "id": 41742,
       "username": "M Ok You",
-      "global_placement": 7041,
+      "global_placement": 7042,
       "points": 1.22,
       "country": "Unknown",
       "badge": "pc",
@@ -4979,7 +4979,7 @@
     "mirageee": {
       "id": 28256,
       "username": "mirageee",
-      "global_placement": 12111,
+      "global_placement": 12115,
       "points": 0.27,
       "country": "Kazakhstan",
       "badge": "pc",
