@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T21:33:58.671799+00:00",
+  "updated_at": "2026-12-25T01:48:35.166299+00:00",
   "players": {
     "went1xgmd": {
       "id": 38987,
       "username": "went1xgd",
-      "global_placement": 14275,
+      "global_placement": 14285,
       "points": 0.12,
       "country": "Belarus",
       "badge": "pc",
@@ -43,7 +43,7 @@
     "Magnum": {
       "id": 18356,
       "username": "Magnum",
-      "global_placement": 4075,
+      "global_placement": 4076,
       "points": 3.47,
       "country": "Moldova",
       "badge": "pc",
@@ -208,7 +208,7 @@
     "Zafsa": {
       "id": 18651,
       "username": "Zafsa",
-      "global_placement": 970,
+      "global_placement": 971,
       "points": 52.7,
       "country": "Russia",
       "badge": "mobile",
@@ -1616,7 +1616,7 @@
     "Фанат Абстракта": {
       "id": 951,
       "username": "Фанат Абстракта",
-      "global_placement": 1515,
+      "global_placement": 1516,
       "points": 19.15,
       "country": "Russia",
       "badge": "pc",
@@ -1949,7 +1949,7 @@
     "arslnxx": {
       "id": 19027,
       "username": "arslnxx",
-      "global_placement": 5366,
+      "global_placement": 5368,
       "points": 2.12,
       "country": "India",
       "badge": "pc",
@@ -3527,7 +3527,7 @@
     "ferux": {
       "id": 33994,
       "username": "ferux",
-      "global_placement": 4591,
+      "global_placement": 4592,
       "points": 2.83,
       "country": "Belarus",
       "badge": "pc",
@@ -3720,7 +3720,7 @@
     "Mateex": {
       "id": 6053,
       "username": "Mateex",
-      "global_placement": 1282,
+      "global_placement": 1283,
       "points": 27.15,
       "country": "Ukraine",
       "badge": "mobile",
@@ -4400,7 +4400,7 @@
     "CosmoReator": {
       "id": 24070,
       "username": "CosmoReator",
-      "global_placement": 4580,
+      "global_placement": 4581,
       "points": 2.84,
       "country": "Russia",
       "badge": "pc",
@@ -4940,7 +4940,7 @@
     "M Ok You": {
       "id": 41742,
       "username": "M Ok You",
-      "global_placement": 7044,
+      "global_placement": 7045,
       "points": 1.22,
       "country": "Unknown",
       "badge": "pc",
@@ -4979,7 +4979,7 @@
     "mirageee": {
       "id": 28256,
       "username": "mirageee",
-      "global_placement": 12118,
+      "global_placement": 12125,
       "points": 0.27,
       "country": "Kazakhstan",
       "badge": "pc",
@@ -5018,7 +5018,7 @@
     "Stylish": {
       "id": 2629,
       "username": "Stylish",
-      "global_placement": 3753,
+      "global_placement": 3755,
       "points": 3.98,
       "country": "Russia",
       "badge": "pc",
@@ -5211,7 +5211,7 @@
     "meyv": {
       "id": 37330,
       "username": "meyv",
-      "global_placement": 5809,
+      "global_placement": 5812,
       "points": 1.81,
       "country": "Unknown",
       "badge": "pc",
@@ -5264,7 +5264,7 @@
     "Redis_GD435": {
       "id": 21222,
       "username": "Redis_GD435",
-      "global_placement": 3717,
+      "global_placement": 3718,
       "points": 4.03,
       "country": "Russia",
       "badge": "pc",
@@ -5843,7 +5843,7 @@
     "Skraity": {
       "id": 28896,
       "username": "Skraity",
-      "global_placement": 7326,
+      "global_placement": 7327,
       "points": 1.11,
       "country": "Ukraine",
       "badge": "pc",
@@ -5966,7 +5966,7 @@
     "StintlerGD": {
       "id": 18689,
       "username": "StintlerGD",
-      "global_placement": 1086,
+      "global_placement": 1087,
       "points": 39.57,
       "country": "Belarus",
       "badge": "pc",
@@ -7206,7 +7206,7 @@
     "Tanker674": {
       "id": 26186,
       "username": "Tanker674",
-      "global_placement": 5744,
+      "global_placement": 5747,
       "points": 1.85,
       "country": "Belarus",
       "badge": "pc",
