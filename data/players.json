@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T14:27:00.696568+00:00",
+  "updated_at": "2027-01-02T19:37:29.684594+00:00",
   "players": {
     "went1xgmd": {
       "id": 38987,
       "username": "went1xgd",
-      "global_placement": 9965,
+      "global_placement": 9969,
       "points": 0.6,
       "country": "Belarus",
       "badge": "pc",
@@ -57,7 +57,7 @@
     "Magnum": {
       "id": 18356,
       "username": "Magnum",
-      "global_placement": 4150,
+      "global_placement": 4151,
       "points": 3.46,
       "country": "Moldova",
       "badge": "pc",
@@ -222,7 +222,7 @@
     "Zafsa": {
       "id": 18651,
       "username": "Zafsa",
-      "global_placement": 958,
+      "global_placement": 959,
       "points": 56.47,
       "country": "Russia",
       "badge": "mobile",
@@ -1115,7 +1115,7 @@
     "Vanchos": {
       "id": 18210,
       "username": "Vanchos",
-      "global_placement": 1961,
+      "global_placement": 1962,
       "points": 12.52,
       "country": "Ukraine",
       "badge": "pc",
@@ -1630,7 +1630,7 @@
     "Фанат Абстракта": {
       "id": 951,
       "username": "Фанат Абстракта",
-      "global_placement": 1539,
+      "global_placement": 1540,
       "points": 19.14,
       "country": "Russia",
       "badge": "pc",
@@ -1963,7 +1963,7 @@
     "arslnxx": {
       "id": 19027,
       "username": "arslnxx",
-      "global_placement": 5464,
+      "global_placement": 5466,
       "points": 2.11,
       "country": "India",
       "badge": "pc",
@@ -2587,7 +2587,7 @@
     "Amabest": {
       "id": 29826,
       "username": "Amabest",
-      "global_placement": 2393,
+      "global_placement": 2395,
       "points": 8.85,
       "country": "Ukraine",
       "badge": "pc",
@@ -2948,7 +2948,7 @@
     "LoyalVladik": {
       "id": 21713,
       "username": "LoyalVladik",
-      "global_placement": 802,
+      "global_placement": 803,
       "points": 87.3,
       "country": "Russia",
       "badge": "pc",
@@ -3141,7 +3141,7 @@
     "egyssgd": {
       "id": 31906,
       "username": "egyssgd",
-      "global_placement": 8791,
+      "global_placement": 8794,
       "points": 0.78,
       "country": "Russia",
       "badge": "pc",
@@ -3194,7 +3194,7 @@
     "Velance": {
       "id": 24510,
       "username": "Velance",
-      "global_placement": 3239,
+      "global_placement": 3244,
       "points": 5.16,
       "country": "Russia",
       "badge": "pc",
@@ -3555,7 +3555,7 @@
     "ferux": {
       "id": 33994,
       "username": "ferux",
-      "global_placement": 4656,
+      "global_placement": 4657,
       "points": 2.83,
       "country": "Belarus",
       "badge": "pc",
@@ -3748,7 +3748,7 @@
     "Mateex": {
       "id": 6053,
       "username": "Mateex",
-      "global_placement": 1307,
+      "global_placement": 1309,
       "points": 27.12,
       "country": "Ukraine",
       "badge": "mobile",
@@ -4428,7 +4428,7 @@
     "CosmoReator": {
       "id": 24070,
       "username": "CosmoReator",
-      "global_placement": 4669,
+      "global_placement": 4670,
       "points": 2.82,
       "country": "Russia",
       "badge": "pc",
@@ -4509,7 +4509,7 @@
     "noN2me": {
       "id": 28295,
       "username": "noN2me",
-      "global_placement": 1637,
+      "global_placement": 1638,
       "points": 17.0,
       "country": "Ukraine",
       "badge": "mobile",
@@ -4968,7 +4968,7 @@
     "M Ok You": {
       "id": 41742,
       "username": "M Ok You",
-      "global_placement": 7164,
+      "global_placement": 7167,
       "points": 1.22,
       "country": "Unknown",
       "badge": "pc",
@@ -5007,7 +5007,7 @@
     "mirageee": {
       "id": 28256,
       "username": "mirageee",
-      "global_placement": 12327,
+      "global_placement": 12332,
       "points": 0.27,
       "country": "Kazakhstan",
       "badge": "pc",
@@ -5046,7 +5046,7 @@
     "Stylish": {
       "id": 2629,
       "username": "Stylish",
-      "global_placement": 3813,
+      "global_placement": 3815,
       "points": 3.97,
       "country": "Russia",
       "badge": "pc",
@@ -5239,7 +5239,7 @@
     "meyv": {
       "id": 37330,
       "username": "meyv",
-      "global_placement": 5900,
+      "global_placement": 5902,
       "points": 1.81,
       "country": "Unknown",
       "badge": "pc",
@@ -5292,7 +5292,7 @@
     "Redis_GD435": {
       "id": 21222,
       "username": "Redis_GD435",
-      "global_placement": 3783,
+      "global_placement": 3785,
       "points": 4.01,
       "country": "Russia",
       "badge": "pc",
@@ -5457,7 +5457,7 @@
     "Kinoxas": {
       "id": 26120,
       "username": "Kinoxas",
-      "global_placement": 2398,
+      "global_placement": 2400,
       "points": 8.83,
       "country": "Kazakhstan",
       "badge": "pc",
@@ -5762,12 +5762,54 @@
     "clandd": {
       "id": 29605,
       "username": "clandd",
-      "global_placement": 3499,
-      "points": 4.57,
+      "global_placement": 799,
+      "points": 88.97,
       "country": "Belarus",
       "badge": "pc",
       "is_banned": false,
       "completed_levels": [
+        {
+          "id": 1952,
+          "ingame_id": null,
+          "name": "Trotil",
+          "placement": 240,
+          "points": null,
+          "creator": null,
+          "holder": null,
+          "verification_url": null,
+          "level_url": "https://demonlist.org/classic/1952",
+          "video_url": "https://youtu.be/ZdSmF4EvjO8?si=KS6liOvLug5n50Vi",
+          "percent": 100,
+          "status": "accepted"
+        },
+        {
+          "id": 1733,
+          "ingame_id": null,
+          "name": "UNKNOWN",
+          "placement": 149,
+          "points": null,
+          "creator": null,
+          "holder": null,
+          "verification_url": null,
+          "level_url": "https://demonlist.org/classic/1733",
+          "video_url": "https://youtu.be/wkme6Q_8Zhs?si=S8S6CA2LDj5xESDB",
+          "percent": 100,
+          "status": "accepted"
+        },
+        {
+          "id": 2050,
+          "ingame_id": null,
+          "name": "poocubed",
+          "placement": 78,
+          "points": null,
+          "creator": null,
+          "holder": null,
+          "verification_url": null,
+          "level_url": "https://demonlist.org/classic/2050",
+          "video_url": "https://youtu.be/sJXTCaBPxU4?si=wE9a_w72OsPNblYM",
+          "percent": 100,
+          "status": "accepted"
+        },
         {
           "id": 2518,
           "ingame_id": null,
@@ -5871,7 +5913,7 @@
     "Skraity": {
       "id": 28896,
       "username": "Skraity",
-      "global_placement": 7444,
+      "global_placement": 7447,
       "points": 1.11,
       "country": "Ukraine",
       "badge": "pc",
@@ -5994,7 +6036,7 @@
     "StintlerGD": {
       "id": 18689,
       "username": "StintlerGD",
-      "global_placement": 1099,
+      "global_placement": 1100,
       "points": 40.48,
       "country": "Belarus",
       "badge": "pc",
@@ -6761,7 +6803,7 @@
     "z0n1x": {
       "id": 26345,
       "username": "z0n1x",
-      "global_placement": 1988,
+      "global_placement": 1989,
       "points": 12.21,
       "country": "Russia",
       "badge": "pc",
@@ -7248,7 +7290,7 @@
     "Tanker674": {
       "id": 26186,
       "username": "Tanker674",
-      "global_placement": 5833,
+      "global_placement": 5835,
       "points": 1.85,
       "country": "Belarus",
       "badge": "pc",
@@ -7385,7 +7427,7 @@
     "Paberik": {
       "id": 31056,
       "username": "Paberik",
-      "global_placement": 1771,
+      "global_placement": 1773,
       "points": 14.79,
       "country": "Russia",
       "badge": "pc",
@@ -8849,7 +8891,7 @@
     "n0rmalGD": {
       "id": 29533,
       "username": "n0rmalGD",
-      "global_placement": 3154,
+      "global_placement": 3159,
       "points": 5.4,
       "country": "Germany",
       "badge": "pc",
